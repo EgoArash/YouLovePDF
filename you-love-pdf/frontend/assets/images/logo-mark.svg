@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="ylp-logo-title">
+  <title id="ylp-logo-title">You Love PDF</title>
+  <defs>
+    <linearGradient id="ylp-mark-gradient" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E63946"/>
+      <stop offset="1" stop-color="#C92A36"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="12" fill="url(#ylp-mark-gradient)"/>
+  <path d="M14.5 10h13L35 17.5V36a2 2 0 0 1-2 2H14.5a2 2 0 0 1-2-2V12a2 2 0 0 1 2-2Z" fill="#FFFFFF"/>
+  <path d="M27.5 10v6a1.5 1.5 0 0 0 1.5 1.5h6L27.5 10Z" fill="#FDE7E9"/>
+  <path d="m18.5 27.5 4 4 7-8" fill="none" stroke="#E63946" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

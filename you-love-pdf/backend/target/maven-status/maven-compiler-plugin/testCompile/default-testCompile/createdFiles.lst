@@ -1,0 +1,4 @@
+com\youlovepdf\ApplicationSmokeTest.class
+com\youlovepdf\common\error\GlobalExceptionHandlerTest$TestPayload.class
+com\youlovepdf\common\error\GlobalExceptionHandlerTest.class
+com\youlovepdf\common\error\GlobalExceptionHandlerTest$TestController.class
